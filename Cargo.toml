@@ -4,7 +4,7 @@ authors = ["Caido Labs Inc. <dev@caido.io>"]
 description = "Cross platform library to verify if a process is alive"
 repository = "https://github.com/caido/process_alive"
 license = "MIT"
-version = "0.1.1"
+version = "0.2.0"
 edition = "2021"
 
 [dependencies]
