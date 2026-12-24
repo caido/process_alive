@@ -10,6 +10,9 @@ concurrency:
   group: test-${{ github.ref_name }}
   cancel-in-progress: true
 
+env:
+  MISE_ENV: ci
+
 jobs:
   lint:
     runs-on: ubuntu-latest
